@@ -1,25 +1,21 @@
 import java.util.Scanner;
 
-public class media {
+public class media2 {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        //Criar media
+        Scanner leitor = new Scanner(System.in);
 
-        double n1;
-        double n2;
-        double media;
+        double n1, n2, media;
 
-
-        System.out.print("Insira o primeiro número: ");
-        n1 = scanner.nextDouble();
-
+        System.out.print("Insira o primeiro numero: ");
+        n1 = leitor.nextDouble();
 
         System.out.print("Insira o segundo número: ");
-        n2 = scanner.nextDouble();
+        n2 = leitor.nextDouble();
 
-        media = (n1 + n2)/2;
+        media = (n1+n2)/2;
 
-        System.out.printf("A média é:  %.2f" , media);
+        System.out.printf("A média é: %.2f" , media);
+
 
     }
 }
