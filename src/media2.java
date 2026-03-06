@@ -6,10 +6,10 @@ public class media2 {
 
         double n1, n2, media;
 
-        System.out.print("primeiro numero: ");
+        System.out.print("Adicione o primeiro numero: ");
         n1 = leitor.nextDouble();
 
-        System.out.print("segundo número: ");
+        System.out.print("Adicione o segundo número: ");
         n2 = leitor.nextDouble();
 
         media = (n1+n2)/2;
